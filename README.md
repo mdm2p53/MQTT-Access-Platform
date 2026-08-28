@@ -1,5 +1,7 @@
 # Hikvision MQTT Access Platform
 
+此项目为本人大二暑期实习学习项目
+
 一套面向海康 DS-K1T671M 门禁设备的端到端 MQTT 学习与集成项目。Windows 边缘网关通过 HCNetSDK 接收设备事件、管理人员资料并显示实时视频，再使用 MQTT 3.1.1/mTLS 把标准化消息发送到 Java Broker；Broker 负责认证、订阅路由和 MySQL 持久化。
 
 > 本项目用于学习、实验和受控环境集成。涉及门禁开门、人员删除等物理设备操作时，请在现场授权和明确回滚方案下执行。
