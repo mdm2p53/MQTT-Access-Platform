@@ -1,0 +1,77 @@
+# Operating system and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# Local AI and build-tool metadata
+.agents/
+.codex/
+.claude/
+.cursor/
+.tools/
+.github/modernize/
+.maven-user/
+.npm-cache/
+.ppt-master-deps/
+
+# Java / Maven
+**/target/
+**/build/
+*.class
+
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.py[cod]
+.coverage
+htmlcov/
+
+# Runtime data and logs
+gateway/runtime/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.sqlite
+**/*.sqlite3
+*.log
+*.tmp
+
+# Local configuration and secrets
+backend/config/secrets.properties
+gateway/config/settings.json
+backend/local-certs/
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+.env
+.env.*
+!.env.example
+
+# Vendor SDKs and generated binaries
+vendor/
+HCNetSDK*/
+*.dll
+*.lib
+*.exe
+*.chm
+*.spec
+dist/
+
+# Generated office artifacts
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.pdf
+~$*.pptx
+~$*.docx

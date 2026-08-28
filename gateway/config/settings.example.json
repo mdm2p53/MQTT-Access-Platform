@@ -1,0 +1,20 @@
+{
+  "device": {
+    "ip": "192.0.2.10",
+    "port": 8000,
+    "username": "example-user",
+    "sdk_dir": "../vendor/hikvision-sdk"
+  },
+  "broker": {
+    "host": "127.0.0.1",
+    "port": 8883,
+    "username": "mqtt_gateway",
+    "ca_certificate": "../backend/local-certs/ca.crt.pem",
+    "client_certificate": "../backend/local-certs/client-a.crt.pem",
+    "client_private_key": "../backend/local-certs/client-a.key.pem",
+    "keepalive_seconds": 60
+  },
+  "include_picture": true,
+  "custom_subscriptions": [],
+  "access_event_publish_topic": ""
+}
